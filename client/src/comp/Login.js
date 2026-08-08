@@ -5,7 +5,7 @@ export default function Login() {
     const [email,setEmail] = useState("")
     const [password,setPassword] = useState("")
     const navigator = useNavigate()
-    const api = axios.create({baseURL:`http://localhost:5000/`})
+    const api = axios.create({baseURL:`https://online-e-diary-mern.onrender.com/`})
     const handleLogin =(e)=>{
         e.preventDefault()
         api.post('/login',{email:email,password:password})

@@ -11,7 +11,7 @@ export default function Update() {
     const [data, setData] = useState([])
     const handleUpdate = (e) => {
         e.preventDefault()
-        axios.post('http://localhost:5000/updateAnalytics', { token: localStorage.getItem('token'),cattleId:cattleId,data:{grass:grass,health:health},milk:milk,date:date})
+        axios.post('https://online-e-diary-mern.onrender.com/updateAnalytics', { token: localStorage.getItem('token'),cattleId:cattleId,data:{grass:grass,health:health},milk:milk,date:date})
         .then(res=>{
             console.log(res.data)
             alert(res.date)
@@ -26,7 +26,7 @@ export default function Update() {
         setData([])
     }
     useEffect(() => {
-        axios.post('http://localhost:5000/getMyCattles', { token: localStorage.getItem('token') })
+        axios.post('https://online-e-diary-mern.onrender.com/getMyCattles', { token: localStorage.getItem('token') })
             .then(res => {
                 setData(res.data)
             })

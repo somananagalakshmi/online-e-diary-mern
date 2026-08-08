@@ -18,7 +18,7 @@ export default function Register() {
         address
     })
 
-    axios.post('http://localhost:5000/register', {
+    axios.post('https://online-e-diary-mern.onrender.com/register', {
         name: name,
         email: email,
         password: password,

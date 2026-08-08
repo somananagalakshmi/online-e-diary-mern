@@ -9,7 +9,7 @@ export default function Addcatle() {
     const [health,setHealth]= useState("")
     const handleAdd =(e)=>{
         e.preventDefault()
-        axios.post('http://localhost:5000/addcattel',{token:localStorage.getItem('token'),
+        axios.post('https://online-e-diary-mern.onrender.com/addcattle',{token:localStorage.getItem('token'),
         cattleName:name,
         health:health,
         breed:breed,

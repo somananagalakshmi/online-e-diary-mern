@@ -35,7 +35,7 @@ const ManagerDashboard = () => {
 }
 
   useEffect(()=>{
-    axios.post('http://localhost:5000/getMyCattles',{token:localStorage.getItem('token')})
+    axios.post('https://online-e-diary-mern.onrender.com/getMyCattles',{token:localStorage.getItem('token')})
     .then(res=>{
       setCatles(res.data)
       console.log(res.data)
