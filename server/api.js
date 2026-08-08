@@ -16,7 +16,6 @@ app.post('/register',async(req,res)=>{
         return res.status(200).json(ack)
     }
     catch(err){
-    console.log("LOGIN ERROR:", err)
     return res.status(500).json({ message: "Internal server error" })
     }
 })
